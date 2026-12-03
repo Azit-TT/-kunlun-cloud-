@@ -1,0 +1,35 @@
+{
+  "format": "raw-glb-parts-v1",
+  "totalSize": 445865024,
+  "sha256": "2468836e11202ba33acbade9fbebea30d31c3b7b9748b9c66dedd1f985ee84d5",
+  "parts": [
+    {
+      "file": "part-000.bin",
+      "size": 67108864
+    },
+    {
+      "file": "part-001.bin",
+      "size": 67108864
+    },
+    {
+      "file": "part-002.bin",
+      "size": 67108864
+    },
+    {
+      "file": "part-003.bin",
+      "size": 67108864
+    },
+    {
+      "file": "part-004.bin",
+      "size": 67108864
+    },
+    {
+      "file": "part-005.bin",
+      "size": 67108864
+    },
+    {
+      "file": "part-006.bin",
+      "size": 43211840
+    }
+  ]
+}
